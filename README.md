@@ -823,7 +823,7 @@ Copyright &copy; 2016-2026. The Stdlib [Authors][stdlib-authors].
 
 [campaign-of-1812]: https://en.wikipedia.org/wiki/French_invasion_of_Russia_%281812%29
 
-[@minard:1869a]: http://patrimoine.enpc.fr/document/ENPC01_Fol_10975?image=54#bibnum
+[@minard:1869a]: https://heritage.ecoledesponts.fr/ark:/12148/btv1b10484829h
 
 [@wilkinson:2005a]: https://doi.org/10.1007/0-387-28695-0
 

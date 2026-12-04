@@ -4,7 +4,19 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-02)
+## Unreleased (2026-12-04)
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#17028](https://github.com/stdlib-js/stdlib/issues/17028)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +24,7 @@
 
 <details>
 
+-   [`1f28c15`](https://github.com/stdlib-js/stdlib/commit/1f28c15819d296cad9db5eb9b5ae80371153663f) - **docs:** fix broken Markdown link [(#17033)](https://github.com/stdlib-js/stdlib/pull/17033) _(by Debojit Dey)_
 -   [`b0b60c9`](https://github.com/stdlib-js/stdlib/commit/b0b60c9ba3f8e54a24d0882610652195d18b6f6e) - **chore:** rename internal variable to `main` [(#12033)](https://github.com/stdlib-js/stdlib/pull/12033) _(by Philipp Burckhardt)_
 -   [`a297305`](https://github.com/stdlib-js/stdlib/commit/a2973058c05b9d01c7045190a06568d4fefdf5c5) - **bench:** refactor to use string interpolation in `datasets` [(#11618)](https://github.com/stdlib-js/stdlib/pull/11618) _(by Karan Anand)_
 
@@ -25,8 +38,9 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Debojit Dey
 -   Karan Anand
 -   Philipp Burckhardt
 
